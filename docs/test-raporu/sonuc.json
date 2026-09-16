@@ -1,0 +1,99 @@
+{
+  "ozet": {
+    "kirikLinkler": [],
+    "base": "http://localhost:3000",
+    "tarih": "2026-09-16T17:24:43.123Z",
+    "sayfa": 6,
+    "hataliSayfa": 0,
+    "konsolHatasiOlan": 0,
+    "erisilebilirlikSorunu": 3,
+    "yatayKaydirmaOlan": 1,
+    "yavasSayfa": 0
+  },
+  "sayfalar": [
+    {
+      "route": "/",
+      "status": 200,
+      "konsolHatalari": [],
+      "jsHatalari": [],
+      "basarisizIstekler": [],
+      "erisilebilirlik": [],
+      "sure": 2746,
+      "bulunduguSayfa": null,
+      "sonUrl": "/",
+      "baslik": "Veeam 12 Backup & Replication Real-Time Dashboard",
+      "yatayKaydirma": true
+    },
+    {
+      "route": "/jobs",
+      "status": 200,
+      "konsolHatalari": [],
+      "jsHatalari": [],
+      "basarisizIstekler": [],
+      "erisilebilirlik": [
+        "etiketsiz alan: name=? type=text"
+      ],
+      "sure": 1460,
+      "bulunduguSayfa": null,
+      "sonUrl": "/jobs",
+      "baslik": "Veeam 12 Backup & Replication Real-Time Dashboard",
+      "yatayKaydirma": false
+    },
+    {
+      "route": "/workloads",
+      "status": 200,
+      "konsolHatalari": [],
+      "jsHatalari": [],
+      "basarisizIstekler": [],
+      "erisilebilirlik": [
+        "etiketsiz alan: name=? type=text"
+      ],
+      "sure": 825,
+      "bulunduguSayfa": null,
+      "sonUrl": "/workloads",
+      "baslik": "Veeam 12 Backup & Replication Real-Time Dashboard",
+      "yatayKaydirma": false
+    },
+    {
+      "route": "/repositories",
+      "status": 200,
+      "konsolHatalari": [],
+      "jsHatalari": [],
+      "basarisizIstekler": [],
+      "erisilebilirlik": [
+        "etiketsiz alan: name=? type=text"
+      ],
+      "sure": 800,
+      "bulunduguSayfa": null,
+      "sonUrl": "/repositories",
+      "baslik": "Veeam 12 Backup & Replication Real-Time Dashboard",
+      "yatayKaydirma": false
+    },
+    {
+      "route": "/wallboard",
+      "status": 200,
+      "konsolHatalari": [],
+      "jsHatalari": [],
+      "basarisizIstekler": [],
+      "erisilebilirlik": [],
+      "sure": 1026,
+      "bulunduguSayfa": null,
+      "sonUrl": "/wallboard",
+      "baslik": "Veeam 12 Backup & Replication Real-Time Dashboard",
+      "yatayKaydirma": false
+    },
+    {
+      "route": "/settings",
+      "status": 200,
+      "konsolHatalari": [],
+      "jsHatalari": [],
+      "basarisizIstekler": [],
+      "erisilebilirlik": [],
+      "sure": 956,
+      "bulunduguSayfa": null,
+      "sonUrl": "/settings",
+      "baslik": "Veeam 12 Backup & Replication Real-Time Dashboard",
+      "yatayKaydirma": false
+    }
+  ]
+}

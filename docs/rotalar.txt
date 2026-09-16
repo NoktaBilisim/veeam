@@ -1,0 +1,6 @@
+/
+/jobs
+/workloads
+/repositories
+/wallboard
+/settings

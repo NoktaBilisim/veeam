@@ -1,0 +1,59 @@
+version: '3.8'
+
+services:
+  veeam-dashboard:
+    container_name: veeam-backup-dashboard
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: veeam-backup-dashboard:1.0.0
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:3000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - VEEAM_DB_HOST=${VEEAM_DB_HOST:-10.10.0.7}
+      - VEEAM_DB_PORT=${VEEAM_DB_PORT:-5432}
+      - VEEAM_DB_NAME=${VEEAM_DB_NAME:-VeeamBackup}
+      - VEEAM_DB_USER=${VEEAM_DB_USER:-veeam_readonly}
+      - VEEAM_DB_PASSWORD=${VEEAM_DB_PASSWORD:-}
+      - VEEAM_DB_SSL=${VEEAM_DB_SSL:-false}
+      - VEEAM_DB_POOL_MAX=${VEEAM_DB_POOL_MAX:-5}
+      - VEEAM_DB_TIMEOUT_MS=${VEEAM_DB_TIMEOUT_MS:-5000}
+      - CACHE_TTL_SECONDS=${CACHE_TTL_SECONDS:-30}
+      - AUTO_REFRESH_DEFAULT_SECONDS=${AUTO_REFRESH_DEFAULT_SECONDS:-30}
+      - SLA_TARGET_PERCENT=${SLA_TARGET_PERCENT:-99.0}
+      - AUTH_ENABLED=${AUTH_ENABLED:-false}
+      - AUTH_USER=${AUTH_USER:-admin}
+      - AUTH_PASSWORD=${AUTH_PASSWORD:-}
+      - DISPLAY_TOKEN=${DISPLAY_TOKEN:-}
+      - MOCK_DATA_FALLBACK=${MOCK_DATA_FALLBACK:-false}
+    healthcheck:
+      test: ["CMD-SHELL", "wget --no-verbose --tries=1 --spider http://127.0.0.1:3000/api/v1/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    deploy:
+      resources:
+        limits:
+          cpus: '1.5'
+          memory: 512M
+        reservations:
+          cpus: '0.2'
+          memory: 128M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "20m"
+        max-file: "5"
+    networks:
+      - veeam-net
+
+networks:
+  veeam-net:
+    driver: bridge

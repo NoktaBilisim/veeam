@@ -1,0 +1,14 @@
+{
+  "themeSwitch": true,
+  "jobDrawerOpen": true,
+  "jobFilterStatus": true,
+  "jobSearch": true,
+  "jobSearchEmptyState": false,
+  "workloadRpoFilter": true,
+  "workloadSearch": true,
+  "repoSearch": true,
+  "wallboardInteractive": true,
+  "settingsForm": false,
+  "errorStateSimulated": true,
+  "securityInputTesting": true
+}

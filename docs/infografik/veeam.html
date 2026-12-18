@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Veeam Yedekleme Paneli — Tanıtım İnfografiği</title>
+<style>
+@page{size:1024px 1536px;margin:0}
+:root{--bg:#0b1020;--card:#121a30;--line:#24304f;--y:#facc15;--yd:#ca8a04;--t:#e8ecf6;--m:#9aa6c4;--g:#34d399;--b:#60a5fa}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1024px;height:1536px;background:var(--bg);color:var(--t);font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:1024px;height:1536px;padding:32px 36px;display:flex;flex-direction:column;gap:11px;overflow:hidden}
+svg{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
+.logo{background:#fff;border-radius:12px;overflow:hidden;display:inline-block;box-shadow:0 0 0 1px var(--line)}.logo img{width:300px;display:block}
+h1{font-size:40px;line-height:1.06;margin-top:10px;font-weight:800;white-space:nowrap}
+h1 span{color:var(--y);display:block;font-size:44px}
+.sub{color:var(--y);font-weight:700;letter-spacing:.12em;font-size:14px;margin-top:8px}
+.lead{color:var(--m);font-size:14px;line-height:1.45;margin-top:6px;max-width:470px}
+.roles{width:420px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:6px}
+.roles h3{color:var(--y);font-size:13px;letter-spacing:.1em;text-align:center;margin-bottom:10px}
+.rg{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rg h4{font-size:13px;color:var(--g);margin-bottom:6px;display:flex;gap:6px;align-items:center}
+.rg li{list-style:none;font-size:13px;color:var(--t);padding:3px 0 3px 18px;position:relative;line-height:1.3}
+.rg li:before{content:"✓";position:absolute;left:0;color:var(--g);font-weight:700}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 18px}
+.sh{display:flex;align-items:center;gap:12px;margin-bottom:9px}
+.num{width:30px;height:30px;border-radius:8px;background:var(--y);color:#1a1a1a;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px}
+.sh h2{font-size:17px;letter-spacing:.04em;color:var(--y);font-weight:800;text-transform:uppercase}
+.sh p{color:var(--m);font-size:13px;margin-left:auto;max-width:430px;text-align:right}
+.flow{display:flex;align-items:stretch;gap:8px}
+.step{flex:1;background:#0e1527;border:1px solid var(--line);border-radius:10px;padding:9px 8px;text-align:center}
+.step .ic{font-size:30px;color:var(--y);display:block;margin:0 auto 6px}
+.step b{display:block;font-size:13.5px;margin-bottom:3px}
+.step small{color:var(--m);font-size:11.5px;line-height:1.35;display:block}
+.arr{align-self:center;color:var(--yd);font-size:20px}
+.grid{display:grid;gap:10px}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1fr 1fr}
+.f{background:#0e1527;border:1px solid var(--line);border-radius:10px;padding:10px 13px}
+.f .ic{font-size:22px;color:var(--y);margin-bottom:6px;display:block}
+.f b{font-size:14px;display:block;margin-bottom:3px}
+.f small{font-size:12px;color:var(--m);line-height:1.4;display:block}
+.vat{display:flex;gap:8px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.vat span{background:rgba(250,204,21,.12);border:1px solid rgba(250,204,21,.4);color:var(--y);border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:700}
+.vat em{color:var(--m);font-size:12px;font-style:normal;margin-right:4px}
+.stack{display:flex;gap:10px;flex-wrap:wrap}
+.stack div{background:#0e1527;border:1px solid var(--line);border-radius:10px;padding:10px 14px;flex:1;min-width:150px}
+.stack b{font-size:12px;color:var(--yd);letter-spacing:.08em;display:block;margin-bottom:2px}.stack span{font-size:13px}
+.sec .row2{display:grid;grid-template-columns:1.25fr 1fr;gap:12px}
+.note{border:1px dashed var(--yd);border-radius:10px;padding:12px 14px;font-size:12.5px;color:var(--m);line-height:1.5}
+.note b{color:var(--y);display:flex;gap:6px;align-items:center;margin-bottom:4px;font-size:12.5px}
+footer{margin-top:auto;display:flex;justify-content:space-between;align-items:center;background:#0e1527;border:1px solid var(--line);border-radius:12px;padding:12px 18px;flex:none}
+
+footer p{color:var(--t);font-size:14px;font-weight:600;text-align:center;line-height:1.4}footer p span{color:var(--y)}
+footer a{color:var(--y);font-weight:700;font-size:15px;text-decoration:none}
+</style></head><body><div class="page">
+
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="cam" viewBox="0 0 24 24"><path d="M14.5 4h-5L7.5 6.5H4a1 1 0 0 0-1 1V19a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V7.5a1 1 0 0 0-1-1h-3.5z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M8 9h8M8 12h8M8 15h5"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+<symbol id="sheet" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c2.2.7 3.5 2.6 3.5 5.7"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="percent" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
+<symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 8"/></symbol>
+<symbol id="refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+<symbol id="monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+<symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15z"/><path d="M10 21h4"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 15l3-4 3 2 5-6"/></symbol>
+<symbol id="server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+</defs></svg>
+
+<header>
+ <div>
+  <div class="logo"><img src="logo-kurumsal.png" alt="Nokta Bilişim"></div>
+  <h1>Yedeklemeniz sağlıklı mı?<span>Tek bakışta görün.</span></h1>
+  <div class="sub">VEEAM YEDEKLEME PANELİ &amp; NOC WALLBOARD</div>
+  <p class="lead">Veeam Backup &amp; Replication 12 veritabanını yalnızca okuyarak iş sonuçlarını, SLA'yı, RPO ihlallerini ve depo doluluğunu canlı gösterir. Veeam'e tek satır yazmaz.</p>
+ </div>
+ <div class="roles">
+  <h3>KİM NE YAPAR?</h3>
+  <div class="rg">
+   <div><h4><svg><use href="#eye"/></svg>Yedekleme operatörü</h4><ul>
+    <li>İş sonuçlarını filtreler</li><li>Oturum ve görev detayına bakar</li><li>RPO ihlalli makineleri bulur</li><li>Depo doluluğunu izler</li></ul></div>
+   <div><h4><svg><use href="#monitor"/></svg>NOC / Yönetim</h4><ul>
+    <li>TV'de wallboard açar</li><li>SLA hedefini takip eder</li><li>Sistem ve önbellek sağlığına bakar</li><li>Koyu / açık tema seçer</li></ul></div>
+  </div>
+ </div>
+</header>
+
+<section class="sec">
+ <div class="sh"><div class="num">1</div><h2>Veriden ekrana 5 adım</h2><p>Sorgular salt okunur; sonuçlar kısa süre önbellekte tutulur.</p></div>
+ <div class="flow">
+  <div class="step"><svg class="ic"><use href="#db"/></svg><b>Veeam veritabanı</b><small>PostgreSQL'e salt okunur kullanıcıyla bağlanır</small></div><div class="arr">›</div>
+  <div class="step"><svg class="ic"><use href="#shield"/></svg><b>Okuma kilidi</b><small>Oturum READ ONLY; yazma komutları süzgeçte reddedilir</small></div><div class="arr">›</div>
+  <div class="step"><svg class="ic"><use href="#zap"/></svg><b>Önbellek</b><small>30 sn bellek önbelleği; çok ekran, tek sorgu</small></div><div class="arr">›</div>
+  <div class="step"><svg class="ic"><use href="#chart"/></svg><b>Panel</b><small>KPI, SLA, trend, iş ve depo ekranları</small></div><div class="arr">›</div>
+  <div class="step"><svg class="ic"><use href="#monitor"/></svg><b>TV wallboard</b><small>Menüsüz tam ekran; geri sayımla yenilenir</small></div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="sh"><div class="num">2</div><h2>Ekranlar</h2><p>Soldaki menüden altı sayfa.</p></div>
+ <div class="grid g3">
+  <div class="f"><svg class="ic"><use href="#chart"/></svg><b>Genel bakış</b><small>KPI kartları, SLA uyumu, saatlik başarı trendi, depolama özeti ve son alarmlar.</small></div>
+  <div class="f"><svg class="ic"><use href="#list"/></svg><b>Yedekleme işleri</b><small>Sayfalı liste; durum ve arama filtresi. Satıra tıklayınca oturum ve görev detayı çekmecesi açılır.</small></div>
+  <div class="f"><svg class="ic"><use href="#server"/></svg><b>Korunan iş yükleri</b><small>Sanal makine ve sunucular; son yedeğe göre RPO durumu.</small></div>
+  <div class="f"><svg class="ic"><use href="#folder"/></svg><b>Depolama havuzları</b><small>Depo kapasitesi, doluluk çubukları ve eşik uyarıları.</small></div>
+  <div class="f"><svg class="ic"><use href="#monitor"/></svg><b>NOC wallboard</b><small>Büyük KPI sayaçları, canlı saat, yenileme geri sayımı ve tam ekran.</small></div>
+  <div class="f"><svg class="ic"><use href="#refresh"/></svg><b>Sistem &amp; sağlık</b><small>Veritabanı bağlantı durumu ve önbellek metrikleri; sağlık uç noktası ayrıca sunulur.</small></div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="sh"><div class="num">3</div><h2>Uyarı eşikleri</h2><p>Kırmızıya dönmeden önce uyarır.</p></div>
+ <div class="row2">
+  <div class="f"><svg class="ic"><use href="#clock"/></svg><b>RPO takibi</b><small>Son başarılı yedeğin yaşına göre sunucu ve sanal makineler sınıflanır.</small>
+   <div class="vat"><span>OK: 24 sa içinde</span><span>Uyarı: 24-48 sa</span><span>Kritik: 48 sa üzeri</span></div></div>
+  <div class="f"><svg class="ic"><use href="#bell"/></svg><b>Depo doluluğu</b><small>Kapasite oranı iki eşikle değerlendirilir.</small>
+   <div class="vat"><span>Uyarı: %85</span><span>Kritik: %95</span></div></div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="sh"><div class="num">4</div><h2>Güvenlik &amp; gizlilik</h2><p>Operasyonel Veeam veritabanı korunur.</p></div>
+ <div class="grid g3">
+  <div class="f"><svg class="ic"><use href="#shield"/></svg><b>Sıfır yazma</b><small>READ ONLY oturum ve SQL süzgeci; yazma veya şema değiştirme komutu çalışmaz.</small></div>
+  <div class="f"><svg class="ic"><use href="#users"/></svg><b>İsteğe bağlı kimlik</b><small>Açılırsa Basic Auth, Bearer veya ekran belirteci ile erişim.</small></div>
+  <div class="f"><svg class="ic"><use href="#zap"/></svg><b>İstek sınırı</b><small>İstemci başına dakikada en fazla 100 istek; aşılırsa 429 döner.</small></div>
+  <div class="f"><svg class="ic"><use href="#lock"/></svg><b>Güvenlik başlıkları</b><small>CSP, HSTS, X-Frame-Options ve diğer tarayıcı koruma başlıkları.</small></div>
+  <div class="f"><svg class="ic"><use href="#eye"/></svg><b>Log maskeleme</b><small>Parola, belirteç, e-posta, iç ağ IP'si ve etki alanı kullanıcıları loglarda gizlenir.</small></div>
+  <div class="f"><svg class="ic"><use href="#db"/></svg><b>Düşük yük</b><small>En fazla 5 veritabanı bağlantısı; Veeam sunucusu yorulmaz.</small></div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="sh"><div class="num">5</div><h2>Teknoloji</h2><p>Konteynerde tek servis olarak çalışır.</p></div>
+ <div class="stack">
+  <div><b>UYGULAMA</b><span>Next.js 14 · TypeScript</span></div>
+  <div><b>VERİ KAYNAĞI</b><span>Veeam 12 · PostgreSQL</span></div>
+  <div><b>ARAYÜZ</b><span>React · Tailwind · Recharts</span></div>
+  <div><b>TEMA &amp; DURUMLAR</b><span>Koyu/açık · 5 UX durumu</span></div>
+  <div><b>DAĞITIM</b><span>Docker · root olmayan kullanıcı</span></div>
+ </div>
+</section>
+
+<footer>
+ <p style="text-align:left;color:var(--m);font-style:italic;font-weight:500">2007'den beri teknolojideki noktanız…</p>
+ <p>Yalnızca oku. <span>Canlı izle.</span> Zamanında müdahale et.</p>
+ <a>Nokta Bilişim</a>
+</footer>
+</div></body></html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEEAM 12 Backup Dashboard - Kullanıcı Kılavuzu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @media print {
+            .no-print { display: none; }
+            body { background-color: white; color: black; }
+            .page-break { page-break-before: always; }
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <div class="max-w-4xl mx-auto my-10 p-8 bg-white shadow-2xl rounded-xl border border-slate-200">
+        <!-- Header -->
+        <div class="text-center border-b-4 border-blue-600 pb-6 mb-8">
+            <h1 class="text-4xl font-extrabold text-blue-800 mb-2">VEEAM 12 Backup Dashboard</h1>
+            <h2 class="text-2xl font-semibold text-slate-600">Kapsamlı Kullanıcı Kılavuzu</h2>
+            <p class="text-slate-400 mt-2">Sürüm: 1.0 | Tarih: 16 Ekim 2026</p>
+        </div>
+
+        <!-- Table of Contents -->
+        <div class="bg-slate-100 p-6 rounded-lg mb-10 no-print">
+            <h3 class="text-xl font-bold mb-4 text-slate-800">İçindekiler</h3>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-blue-600 underline">
+                <li><a href="#intro">1. Giriş</a></li>
+                <li><a href="#architecture">2. Sistem Mimarisi ve Güvenlik</a></li>
+                <li><a href="#roles">3. Kullanıcı Rolleri ve Erişim</a></li>
+                <li><a href="#kpi">4. Dashboard Ana Sayfa ve KPI Analizi</a></li>
+                <li><a href="#jobs">5. Job Yönetimi</a></li>
+                <li><a href="#workloads">6. İş Yükleri ve RPO Takibi</a></li>
+                <li><a href="#repo">7. Repository Kapasite Yönetimi</a></li>
+                <li><a href="#wallboard">8. Wallboard ve Canlı İzleme</a></li>
+                <li><a href="#troubleshooting">9. Sorun Giderme</a></li>
+                <li><a href="#admin">10. Yönetici Rehberi</a></li>
+            </ul>
+        </div>
+
+        <!-- Sections -->
+        <section id="intro" class="mb-10">
+            <h3 class="text-2xl font-bold text-blue-700 mb-4 border-l-4 border-blue-600 pl-3">1. Giriş</h3>
+            <p class="text-lg leading-relaxed text-slate-700">
+                Veeam 12 Backup Dashboard, kurumun veri koruma stratejisinin görünürlüğünü artırmak için geliştirilmiş profesyonel bir izleme panelidir. Sistem, Veeam v12 PostgreSQL veritabanı ile entegre çalışarak, yedekleme operasyonlarının başarısını, riskli alanları ve kapasite durumlarını anlık olarak raporlar.
+            </p>
+        </section>
+
+        <section id="architecture" class="mb-10">
+            <h3 class="text-2xl font-bold text-blue-700 mb-4 border-l-4 border-blue-600 pl-3">2. Sistem Mimarisi ve Güvenlik</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="p-4 bg-blue-50 rounded-lg border border-blue-100">
+                    <h4 class="font-bold text-blue-800 mb-2">Sıfır Yazma Garantisi</h4>
+                    <p class="text-sm text-slate-600">Sistem sadece SELECT sorguları çalıştırır. Veritabanı üzerinde hiçbir yazma işlemi yapılması teknik olarak imkansızdır.</p>
+                </div>
+                <div class="p-4 bg-blue-50 rounded-lg border border-blue-100">
+                    <h4 class="font-bold text-blue-800 mb-2">Salt-Okunur Erişim</h4>
+                    <p class="text-sm text-slate-600">Özel tanımlanmış bir read-only PostgreSQL kullanıcısı ile güvenli bağlantı kurulur.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="roles" class="mb-10">
+            <h3 class="text-2xl font-bold text-blue-700 mb-4 border-l-4 border-blue-600 pl-3">3. Kullanıcı Rolleri ve Erişim</h3>
+            <table class="w-full text-left border-collapse border border-slate-300">
+                <thead>
+                    <tr class="bg-slate-200">
+                        <th class="p-3 border border-slate-300">Rol</th>
+                        <th class="p-3 border border-slate-300">Odak Noktası</th>
+                        <th class="p-3 border border-slate-300">Temel Kullanım Alanı</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="p-3 border border-slate-300 font-semibold">IT Yöneticisi</td>
+                        <td class="p-3 border border-slate-300">Genel Sağlık ve SLA</td>
+                        <td class="p-3 border border-slate-300">KPI Kartları, Başarı Oranları</td>
+                    </tr>
+                    <tr>
+                        <td class="p-3 border border-slate-300 font-semibold">Sistem Mühendisi</td>
+                        <td class="p-3 border border-slate-300">Hata Analizi ve Çözüm</td>
+                        <td class="p-3 border border-slate-300">Job Logları, RPO İhlalleri</td>
+                    </tr>
+                    <tr>
+                        <td class="p-3 border border-slate-300 font-semibold">NOC Ekibi</td>
+                        <td class="p-3 border border-slate-300">Anlık Durum ve Alarm</td>
+                        <td class="p-3 border border-slate-300">Wallboard Modu, Canlı Liste</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="kpi" class="mb-10">
+            <h3 class="text-2xl font-bold text-blue-700 mb-4 border-l-4 border-blue-600 pl-3">4. Dashboard Ana Sayfa ve KPI Analizi</h3>
+            <p class="mb-4 text-slate-700">Ana ekranda yer alan KPI kartları, sistemin anlık sağlığını özetler:</p>
+            <ul class="list-disc ml-6 space-y-2 text-slate-700">
+                <li><strong>Toplam Job Sayısı:</strong> Sistemde tanımlı olan tüm yedekleme görevleri.</li>
+                <li><strong>Başarı Oranı (%):</strong> <span class="font-mono bg-slate-100 px-1">(Başarılı / Toplam) * 100</span></li>
+                <li><strong>SLA Uyumluluğu:</strong> Kritik eşik altındaki durumlarda otomatik renk kodlaması (Kırmızı/Sarı).</li>
+            </ul>
+        </section>
+
+        <section id="jobs" class="mb-10">
+            <h3 class="text-2xl font-bold text-blue-700 mb-4 border-l-4 border-blue-600 pl-3">5. Job Yönetimi</h3>
+            <div class="bg-slate-50 p-4 rounded-lg mb-4 border border-slate-200">
+                <h4 class="font-bold mb-2">Hata Analiz Süreci:</h4>
+                <ol class="list-decimal ml-6 space-y-2 text-slate-700">
+                    <li>Hatalı veya uyarılı bir Job'a tıklayın.</li>
+                    <li>Sağ tarafta açılan <strong>Detay Paneli (Drawer)</strong> üzerinden ham hata mesajını okuyun.</li>
+                    <li>Loglardaki anahtar kelimelere göre müdahale planı oluşturun.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="workloads" class="mb-10">
+            <h3 class="text-2xl font-bold text-blue-700 mb-4 border-l-4 border-blue-600 pl-3">6. İş Yükleri ve RPO Takibi</h3>
+            <div class="flex items-center p-4 bg-red-50 border-l-4 border-red-600 rounded-r-lg mb-4">
+                <span class="text-red-700 font-bold">⚠️ KRİTİK UYARI:</span>
+                <span class="ml-2 text-red-600">Son başarılı yedeği 24 saati geçmiş tüm nesneler kırmızı ile vurgulanır.</span>
+            </div>
+            <p class="text-slate-700">Üst kısımdaki arama kutusu ile VM adına veya Job adına göre anlık filtreleme yapabilirsiniz.</p>
+        </section>
+
+        <section id="repo" class="mb-10">
+            <h3 class="text-2xl font-bold text-blue-700 mb-4 border-l-4 border-blue-600 pl-3">7. Repository Kapasite Yönetimi</h3>
+            <div class="space-y-3">
+                <div class="flex items-center gap-4">
+                    <div class="w-full bg-slate-200 rounded-full h-4 overflow-hidden">
+                        <div class="bg-green-500 h-full" style="width: 60%"></div>
+                    </div>
+                    <span class="text-sm font-semibold text-green-700">Normal (%0-85)</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-full bg-slate-200 rounded-full h-4 overflow-hidden">
+                        <div class="bg-orange-500 h-full" style="width: 90%"></div>
+                    </div>
+                    <span class="text-sm font-semibold text-orange-700">Kritik Yaklaşıyor (%85-95)</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-full bg-slate-200 rounded-full h-4 overflow-hidden">
+                        <div class="bg-red-600 h-full" style="width: 97%"></div>
+                    </div>
+                    <span class="text-sm font-semibold text-red-700">Kritik Doluluk (%95+)</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="wallboard" class="mb-10">
+            <h3 class="text-2xl font-bold text-blue-700 mb-4 border-l-4 border-blue-600 pl-3">8. Wallboard ve Canlı İzleme</h3>
+            <p class="text-slate-700 mb-4">NOC ekranları için yüksek kontrastlı, sadeleştirilmiş moddur.</p>
+            <div class="p-4 bg-slate-800 text-white rounded-lg font-mono text-sm">
+                [ Wallboard Aktif ] <br>
+                - Menüler Gizlendi <br>
+                - Yüksek Kontrast Açık <br>
+                - Otomatik Yenileme: 30sn
+            </div>
+        </section>
+
+        <section id="troubleshooting" class="mb-10">
+            <h3 class="text-2xl font-bold text-blue-700 mb-4 border-l-4 border-blue-600 pl-3">9. Sorun Giderme</h3>
+            <table class="w-full text-left border-collapse border border-slate-300">
+                <thead>
+                    <tr class="bg-slate-200">
+                        <th class="p-3 border border-slate-300">Sorun</th>
+                        <th class="p-3 border border-slate-300">Olası Neden</th>
+                        <th class="p-3 border border-slate-300">Çözüm</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="p-3 border border-slate-300 font-semibold">Veriler Güncellenmiyor</td>
+                        <td class="p-3 border border-slate-300">DB Bağlantı Kopması</td>
+                        <td class="p-3 border border-slate-300">Sayfayı yenileyin veya "Yeniden Dene"ye basın.</td>
+                    </tr>
+                    <tr>
+                        <td class="p-3 border border-slate-300 font-semibold">VM Listesi Boş</td>
+                        <td class="p-3 border border-slate-300">Yetki Eksikliği</td>
+                        <td class="p-3 border border-slate-300">DB kullanıcısının SELECT yetkilerini kontrol edin.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="admin" class="mb-10">
+            <h3 class="text-2xl font-bold text-blue-700 mb-4 border-l-4 border-blue-600 pl-3">10. Yönetici ve Bakım Rehberi</h3>
+            <div class="p-4 bg-slate-100 rounded-lg border border-slate-300">
+                <h4 class="font-bold mb-2 text-slate-800">Kritik Yapılandırma (.env):</h4>
+                <ul class="list-disc ml-6 space-y-1 text-sm font-mono text-slate-600">
+                    <li>DB_HOST: 10.10.0.7</li>
+                    <li>DB_USER: read_only_user</li>
+                    <li>DB_PASS: [Encrypted]</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <div class="text-center border-t border-slate-200 pt-6 mt-10 text-slate-400 text-sm">
+            <p>&copy; 2026 Nokta Bilişim Danışmanlık. Tüm hakları saklıdır.</p>
+            <p class="mt-1">VEEAM 12 Backup Dashboard Yönetim Dokümanı</p>
+        </div>
+
+        <!-- Print Button -->
+        <div class="text-center mt-8 no-print">
+            <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full shadow-lg transition-all transform hover:scale-105">
+                📄 PDF Olarak Kaydet / Yazdır
+            </button>
+        </div>
+    </div>
+</body>
+</html>
